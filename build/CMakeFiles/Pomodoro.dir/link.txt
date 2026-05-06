@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Pomodoro.dir/src/main.cpp.o -o Pomodoro   -L/home/james/Projects/PomodoroTimer/vendor/raylib/unix/lib  -Wl,-rpath,/home/james/Projects/PomodoroTimer/vendor/raylib/unix/lib -lraylib 

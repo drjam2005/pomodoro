@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/james/Projects/PomodoroTimer/build",
+  "command": "/usr/bin/c++  -I/home/james/Projects/PomodoroTimer/include -I/home/james/Projects/PomodoroTimer/vendor/raylib/unix/include  -o CMakeFiles/Pomodoro.dir/src/main.cpp.o -c /home/james/Projects/PomodoroTimer/src/main.cpp",
+  "file": "/home/james/Projects/PomodoroTimer/src/main.cpp",
+  "output": "CMakeFiles/Pomodoro.dir/src/main.cpp.o"
+}
+]

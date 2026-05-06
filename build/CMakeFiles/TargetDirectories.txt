@@ -1,0 +1,3 @@
+/home/james/Projects/PomodoroTimer/build/CMakeFiles/Pomodoro.dir
+/home/james/Projects/PomodoroTimer/build/CMakeFiles/edit_cache.dir
+/home/james/Projects/PomodoroTimer/build/CMakeFiles/rebuild_cache.dir
